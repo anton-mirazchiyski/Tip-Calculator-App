@@ -15,7 +15,7 @@ section.result {
     border-width: 0;
     padding: 0.3rem 0;
     background-color: #0d686d;
-    color: #055e64;
+    color: rgb(190, 225, 228);
 }
 
 .result-text > p {
@@ -23,7 +23,7 @@ section.result {
 }
 
 .result-text > span {
-    color: #568e92;
+    color: #8fb4b6;
 }
 
 .tip-amount-result, .total-amount-result {
@@ -46,4 +46,5 @@ section.result {
 
 .reset-result-btn:hover {
     background-color: #9fe8df !important;
+    color: #085050 !important;
 }

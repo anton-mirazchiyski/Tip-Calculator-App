@@ -108,6 +108,7 @@ export function performCalculations() {
     calculateTipAmountPerPerson(bill, tipPercentage, peopleCount);
     calculateTotalAmountPerPerson(bill, tipPercentage, peopleCount);
     resetResultButtonElement.style.backgroundColor = '#26c2ad';
+    resetResultButtonElement.style.color = '#00474b';
 }
 
 
@@ -141,4 +142,5 @@ export function resetResults() {
     tipAmountResultElement.textContent = '0.00';
     totalAmountResultElement.textContent = '0.00';
     resetResultButtonElement.style.backgroundColor = '#0d686d';
+    resetResultButtonElement.style.color = 'rgb(190, 225, 228)';
 }
