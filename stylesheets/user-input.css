@@ -59,7 +59,7 @@ ul.tip-percentage-list {
 .percentage-btn {
     display: block;
     padding: 0.4rem 2rem;
-    min-width: 123px;
+    min-width: 7.688rem;
     background-color: #00474b;
     color: #fff;
     border-radius: 6px;
@@ -114,4 +114,9 @@ input[type="number"]::placeholder {
 .percentage-btn:hover {
     background-color: #9fe8df;
     color: #00474b;
+}
+
+.percentage-btn:focus {
+    outline: 2px solid #75c6bb;
+    outline-offset: 2px;
 }

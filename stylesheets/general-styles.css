@@ -1,5 +1,5 @@
 body {
-    font: 1rem/1.5 "Space Mono", "sans-serif";
+    font: 1rem/1.5 "Space Mono", sans-serif;
     font-weight: 700;
     background-color: #c5e4e7;
     display: flex;

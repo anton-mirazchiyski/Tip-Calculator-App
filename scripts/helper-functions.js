@@ -37,7 +37,7 @@ export const getSelectedTipPercentage = () => {
 export const getPeopleCount = () => {
     const peopleCount = Number(peopleInputElement.value);
 
-    if (peopleInputElement.value == '') {
+    if (peopleInputElement.value === '') {
         return null;
     }
     
